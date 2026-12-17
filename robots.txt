@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aleyna-keles.github.io/catmin/sitemap.xml
