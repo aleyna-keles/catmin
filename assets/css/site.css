@@ -137,3 +137,12 @@ section.alt .quote{background:var(--cream)}
 .quote figcaption{margin-top:14px;color:var(--muted);font-size:15px}
 .quote-cta{margin:18px 0 0}
 .sign{font-weight:900;color:var(--purple-dark)}
+/* consent card */
+.consent{position:fixed;left:16px;bottom:16px;z-index:50;max-width:360px;background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px 16px;box-shadow:0 10px 30px rgba(94,45,176,.18);font-size:14px;line-height:1.45}
+.consent p{margin:0 0 10px;color:var(--ink)}
+.consent-btns{display:flex;gap:10px;flex-wrap:wrap}
+.consent .btn.small{font-size:14px;padding:8px 14px;cursor:pointer;font-family:inherit;border:0}
+.consent .btn.ghost{border:2px solid var(--ink)}
+@media(max-width:480px){.consent{left:10px;right:10px;bottom:10px;max-width:none;display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:13px}.consent p{margin:0;flex:1}.consent .consent-more{display:none}.consent-btns{flex-wrap:nowrap;gap:8px}.consent .btn.small{padding:7px 12px;font-size:13px}}
+/* mobile hero: keep the main button inside the first screen */
+@media(max-width:480px){.hero{padding:24px 0 32px}.hero .wrap{gap:18px}.hero-art .appicon,.hero-art figcaption{display:none}.hero-art .sleep{width:min(100%,210px)}}
