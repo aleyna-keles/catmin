@@ -2,7 +2,7 @@
 
 Catmin, internette gezinirken ekranının köşesinde yaşayan, sana yardım eden ve arada seninle oynayan bir kedi. Ücretsiz bir Chrome eklentisi.
 
-**[Chrome Web Mağazası'nda gör →](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach)** · **[Tanıtım videosu →](https://www.youtube.com/watch?v=Zx4eE1Ob2cQ)**
+**[Web sitesi →](https://aleyna-keles.github.io/catmin/)** · **[Chrome Web Mağazası →](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach)** · **[Edge Eklentileri →](https://microsoftedge.microsoft.com/addons/detail/catmin-kedili-taray%C4%B1c%C4%B1-a/jmcpedbeeajekmgmjpihjccfjicmfngh)** · **[YouTube kanalı →](https://www.youtube.com/@catminapp)** · **[Tanıtım videosu →](https://www.youtube.com/watch?v=jxyCDJJU_5c)**
 
 ### Neler yapar?
 - **Sayfa araçları:** ekran görüntüsü, büyüteç, çeviri, sayfaya çizim — başka yere gitmeden
@@ -15,5 +15,7 @@ Catmin, internette gezinirken ekranının köşesinde yaşayan, sana yardım ede
 Fikirden mağazaya kadar ürün kurgusu, marka kimliği, logo, kullanıcı deneyimi ve tanıtım videoları bana ait. Geliştirme yapay zekâ ile yapıldı.
 
 **Diller:** Türkçe, İngilizce
+
+**Beğendiysen:** [Chrome Web Mağazası'nda puan ver ★](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach/reviews)
 
 > Kaynak kod bu repoda paylaşılmamaktadır.
