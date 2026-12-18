@@ -1,5 +1,5 @@
 # Catmin
-> Catmin is a free virtual pet cat and browser assistant extension for Google Chrome and Microsoft Edge. It offers 20-20-20 eye breaks, posture reminders, natural-language reminders, notes, to-dos, page tools (screenshot, magnifier, pen, reading mode, translation), Focus mode, mini games and 7 cats. No ads, no account; data stays on the user's computer. Languages: English and Turkish.
+> Catmin is a free virtual pet cat and browser assistant extension for Google Chrome and Microsoft Edge. It offers 20-20-20 eye breaks, posture reminders, natural-language reminders, notes, to-dos, page tools (screenshot, magnifier, pen, reading mode, translation), Focus mode, mini games and 7 cats. No ads, no account; data stays on the user's computer. Languages: English, Turkish, German, French, Italian, Japanese and Arabic.
 
 - [Home](https://aleyna-keles.github.io/catmin/): features, video and FAQ
 - [How to use Catmin](https://aleyna-keles.github.io/catmin/#how-to-use): install, pin, pick modes, click the cat
