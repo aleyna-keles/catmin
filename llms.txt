@@ -5,6 +5,10 @@
 - [How to use Catmin](https://aleyna-keles.github.io/catmin/#how-to-use): install, pin, pick modes, click the cat
 - [Why Catmin was built](https://aleyna-keles.github.io/catmin/#why-catmin): maker Aleyna Keleş on the goals behind it
 - [Reviews](https://aleyna-keles.github.io/catmin/#reviews): a Chrome Web Store user review
+- [Blog](https://aleyna-keles.github.io/catmin/blog/): posts by the maker
+- [The 20-20-20 rule](https://aleyna-keles.github.io/catmin/blog/20-20-20-rule/): what it is, why it helps, how to remember it
+- [Productivity Chrome extension](https://aleyna-keles.github.io/catmin/blog/productivity-chrome-extension/): reminders, notes, Focus mode and page tools in Catmin
+- [What is a digital pet?](https://aleyna-keles.github.io/catmin/blog/digital-pet/): history from Tamagotchi to browser pets
 - [Help & support](https://aleyna-keles.github.io/catmin/support/): install, settings and common questions
 - [Privacy policy](https://aleyna-keles.github.io/catmin/privacy/)
 - [Chrome Web Store](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach)
