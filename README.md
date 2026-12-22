@@ -19,3 +19,5 @@ Fikirden mağazaya kadar ürün kurgusu, marka kimliği, logo, kullanıcı deney
 **Beğendiysen:** [Chrome Web Mağazası'nda puan ver ★](https://chromewebstore.google.com/detail/henlgjlnahkicelcnlekfpjjigkfnach/reviews)
 
 > Kaynak kod bu repoda paylaşılmamaktadır.
+>
+> © 2026 Aleyna Keleş. Tüm hakları saklıdır. Catmin™ adı, logosu ve kedi karakterleri izinsiz kullanılamaz.
