@@ -33,6 +33,14 @@ gtag('js',new Date());gtag('config','G-1GMG619F7F',{allow_google_signals:false,a
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-1GMG619F7F"></script>
 <link rel="stylesheet" href="../assets/css/site.css">
 
+<style>
+.lang-switch{display:flex;gap:8px;margin:14px 0 18px}
+.lang-switch a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--line);border-radius:999px;font-weight:800;text-decoration:none;color:var(--ink);background:#fff}
+.lang-switch a[aria-current]{background:var(--purple);border-color:var(--purple);color:#fff}
+.policy{scroll-margin-top:420px}
+.policy[hidden]{display:none}
+.policy li{margin:0 0 10px;overflow-wrap:anywhere}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -43,39 +51,74 @@ gtag('js',new Date());gtag('config','G-1GMG619F7F',{allow_google_signals:false,a
 <main id="main">
 <div class="doc"><div class="wrap">
 <h1>Catmin privacy policy</h1>
-<p><em>Last updated: 18 December 2026</em></p>
-<p>Catmin is a free browser extension for Google Chrome and Microsoft Edge: a virtual cat that offers page tools, reminders, breaks and small games. This policy explains what Catmin does with your data.</p>
+<p class="lang-switch"><a href="#en" lang="en" data-lang="en">English</a><a href="#tr" lang="tr" data-lang="tr">Türkçe</a></p>
+<div id="en" class="policy" lang="en">
+<p><em>Last updated: 25 December 2026 · applies to Catmin 2.7.0 and later</em></p>
+<h2>What Catmin is</h2>
+<p>Catmin is a free browser extension for Chrome and Microsoft Edge. A cartoon cat lives in the corner of the websites you visit and helps with small things: water, posture and eye-break reminders, alarms and countdowns, notes and to-dos, modes for study, work, freelance, hobby and fun, a daily report that is ready after the number of hours you choose at the computer, a Report center with daily screen-time and computer-time numbers and charts, optional health tracking (water, meals, weight), a focus mode, a clipboard of the last 10 things you copied (text, and images if you turn it on), a screen recorder, tidying and finding tabs, clearing recent browsing history, split screen, reading tools, screenshots, a magnifier, brightness and warm light, a dark / light mode for websites, a cat that greets you by name and keeps you company while music plays, and simple mini-games. It has no ads, no accounts and no paid features.</p>
 <h2>The short version</h2>
+<p>Everything Catmin knows stays on your own computer, in your browser's local extension storage. Catmin has no server. It does not send, sell, rent or share your data with anyone, and the extension uses no analytics, tracking or advertising code. One exception you control: read aloud may use your browser's online voice when your computer has no voice for that language (see Reading tools).</p>
+<p>Only this website (not the extension) counts visits with Google Analytics. See <a href="#this-website">This website</a>.</p>
+<h2>Data stored on your device</h2>
 <ul>
-<li>Catmin has no account, no ads and no analytics.</li>
-<li>Catmin has no server. Everything you create in Catmin stays on your own computer.</li>
-<li>Catmin does not sell, send or share your data with anyone.</li>
-<li>Only this website (not the extension) counts visits with Google Analytics. See <a href="#this-website">This website</a>.</li>
+<li><strong>Your cat and settings:</strong> cat name, coat, accessories, room items, fish (in-game coins), game scores, language, reminder and quiet-hour settings.</li>
+<li><strong>Your name (optional):</strong> if you tell Catmin your name, it is kept on your device so the cat can call you by it. You can change or delete it in Settings › Profile.</li>
+<li><strong>Reminders, notes and to-dos:</strong> the alarms, countdowns, notes and to-do items you create.</li>
+<li><strong>Modes and plans:</strong> the modes you choose (Student, Work, Freelance, Hobby, Fun) and, if you enter them, your class schedule, homework due dates, study plan and lunch time. They are used only to time your reminders. From version 2.26 Catmin no longer asks for or keeps work hours; any saved earlier are deleted when the extension updates.</li>
+<li><strong>Notes from a page:</strong> if you save selected text as a note, the page's address and title are saved with it so you can open the page again. You can untick this before saving.</li>
+<li><strong>Nest spots:</strong> on sites where your cat had to step aside for a button, the spot is remembered on your device (site name and a position), so the nest starts elsewhere next time. Settings → Sites → Forget clears it.</li>
+<li><strong>Screen-time summary:</strong> while you actively use a tab, Catmin adds one minute to that site's domain name (for example example.com) for today's and this week's report. Full page addresses, page content and browsing history are not stored.</li>
+<li><strong>Daily wellbeing counts:</strong> glasses of water, eye breaks, posture checks and finished tasks, and, if you turn on the cat's greeting (off by default from version 2.29) and answer its once-a-day “How are you today?”, the answer you picked (Good, So-so, Tired or Stressed). It is shown only in your own daily report.</li>
+<li><strong>Time at the computer (from version 2.26):</strong> while the browser is open, Catmin uses the browser's own “idle” signal (whether the keyboard or mouse was used in the last few minutes, and whether the screen is locked) to count the minutes you are at the computer: minutes per day and per hour, the first and last active moment of the day, and how many breaks longer than about 10 minutes you took. Catmin cannot see which program or window you use outside the browser and keeps nothing about them, only the time. When the browser is closed nothing is counted. These numbers are used to tell you your daily report is ready after the number of hours you choose (4, 6, 8 or 10), to space out the cat's reminders and keep it quiet for a while when you come back, and for the charts in the Report center. They are kept with the daily summary on your device for 60 days and are never sent anywhere.</li>
+<li><strong>Daily health numbers:</strong> screen time per hour, minutes in focus mode per hour, your longest stretch without a break, minutes at night, and minutes on social media and video sites (worked out from domain names on your device, using your own social media list). Only the numbers are kept, never what you clicked, which tabs they were, or what you typed.</li>
+<li><strong>Activity counts (from version 2.19):</strong> kept as plain numbers: clicks, key presses, scrolls, tabs opened and closed, the number of different sites visited and Catmin tools used. Never which key, what you typed, where you clicked or which tab or page it was. You can turn them off in Settings › Sites and screen time › Activity counters.</li>
+<li><strong>Cat care and social media minutes (from version 2.27):</strong> the daily summary also keeps, as plain numbers, how many times you fed, watered, petted and played with your cat, and the minutes on your three most-used social media sites that day (domain name only), so the Report center can show them. From version 2.28 it also keeps how many things your cat asked for that day (food, water, play, sleep, teddy, petting), how many of them you met or missed, and your cat's mood at the end of the day (one of three labels: happy, okay or sad). The optional social media time alert and the get-up-and-walk break (both off by default) use only these same numbers and the time-at-the-computer count; they store nothing new.</li>
+<li><strong>Daily summary:</strong> stays on your device for 60 days and is shown in the Report center (day by day, this week and 30 days) and in the daily report (Catmin toolbar button), including the sites where you spent the most minutes (domain names only).</li>
+<li><strong>Breaks done together (from version 2.29):</strong> when you answer a break reminder with “Let's do it together”, or start an eye, stretch, posture or long break yourself, Catmin keeps a short log on your device: the time it started, the kind of break, how many seconds it lasted and whether it was completed or stopped early (at most 30 entries a day). It is shown only in your own report. Answering “I'll keep it in mind” or “Later”, or not answering at all, records nothing.</li>
+<li><strong>Progress:</strong> your level, healthy-day streak, weekly paws, achievements and totals such as the number of eye breaks taken. They stay on your device and are used only for rewards in Catmin.</li>
+<li><strong>Your choices:</strong> what you will mainly use Catmin for (optional, at first run), which Fun mode behaviours are on, care reminder intervals, after how many hours at the computer the daily report is ready, brightness and warm light strength, dark / light mode, music strip size, and whether the welcome and speech-bubble sounds play. The welcome sound is an audio file inside the extension; playing it connects to nothing.</li>
+<li><strong>Highlights:</strong> if you use Highlight, the highlighted words with a few characters around them, the colour and the page address are kept on your device (up to 300 pages), so the highlights come back when you reopen the page. They are never sent anywhere.</li>
+<li><strong>Clipboard, text:</strong> when you copy or cut text on a website, Catmin keeps the last 10 copied items (text up to 5,000 characters each) with the time and the site's domain name, so you can copy them again or add them to a text box from the Clipboard panel. For text, Catmin does not read your clipboard; it only takes the text that was selected, or the plain text the site put on the clipboard, at the moment you copy. Text copied inside frames embedded in the page is included; text copied in the address bar or in other programs is not.</li>
+<li><strong>Clipboard, images (from version 2.22, off until you turn on “Save images too” in the Clipboard panel):</strong> when the copied selection contains images, Catmin downloads up to 3 of them from the page's own image addresses; and, only if you also allow the optional clipboard-read permission, right after you copy an image (for example right-click › Copy image or a site's copy button) and when you open the Clipboard panel, Catmin reads only the image that is on your clipboard, never text. An image copied in another program can therefore be picked up when you open the panel. Images are shrunk (at most 1280 pixels) and kept on your device with a small preview, their size, the site's domain name and a fingerprint used to avoid duplicates.</li>
+<li><strong>Clipboard, your control:</strong> nothing is taken from password fields or private (incognito) windows. You can delete items, clear them all, turn images off or turn the Clipboard off in its panel. Never sent anywhere.</li>
+<li><strong>Backup file:</strong> only when you press Back up in Settings, Catmin saves a file with your notes, to-dos, cat and settings to your own computer's downloads. Nothing is uploaded. Restore reads only the file you choose, on your device.</li>
+<li><strong>Diagnostics:</strong> the last 40 Catmin errors (time, which part of Catmin, the error message with any addresses and emails removed, file and line). No site addresses, page content or typed text. Never sent; you can view or clear it in Settings.</li>
+<li><strong>While the browser is open:</strong> for protected tabs and split screen, only the tab and window IDs are kept in session storage (no addresses or content); they are cleared when the browser closes.</li>
 </ul>
-<h2>What Catmin stores</h2>
-<p>Catmin saves only what it needs to work, in your browser's own extension storage on your device:</p>
+<h2>How Catmin uses browser permissions</h2>
 <ul>
-<li>your settings (cat, name, colours, sounds, modes, reminder times)</li>
-<li>your notes, to-dos and reminders</li>
-<li>your break and activity reports, and any optional trackers you turn on (for example water or meals)</li>
-<li>your game coins and shop items</li>
+<li><strong>tabs, tabGroups, sessions:</strong> to close tabs you haven't used for a while (only after you see the list), group tabs and reopen closed tabs when you ask, to list recently closed tabs (title and site) in Find a tab without storing them, to see which site is active for the screen-time summary, and to count tabs opened and closed for activity counts (numbers only, no addresses).</li>
+<li><strong>history (optional, not requested at install):</strong> only if you allow it, for two things you start yourself. (1) “Also search history” in Find a tab: the search runs on your device with the words you type; results are shown in the list and are not stored or sent. (2) Clear history (last hour or last 24 hours): Catmin deletes your browsing history for that time range on your device. It only counts the entries to tell you how many were deleted; it does not keep or send them. Passwords, cookies and open tabs are not touched. You can remove this permission at any time in chrome://extensions → Details.</li>
+<li><strong>clipboardRead (optional, not requested at install):</strong> only if you turn on “Save images too” in the Clipboard panel and allow it. Catmin then reads only the image on your clipboard (never text) right after you copy and when you open the Clipboard panel, using a hidden extension page, and keeps it on your device as described under Clipboard. You can remove this permission at any time in chrome://extensions → Details.</li>
+<li><strong>offscreen:</strong> to play the cat's short reminder chime from a hidden extension page when the browser blocks sound on a page you have not clicked yet, and, only if you allowed clipboard-read for Clipboard images, to read the image on your clipboard there. It sends nothing.</li>
+<li><strong>declarativeNetRequestWithHostAccess (Focus mode):</strong> while you use Focus mode, Catmin turns on a block list that is bundled with the extension (derived from EasyList) to stop ads and website notification pop-ups. It works on your device; nothing is read, stored or sent. It switches off when Focus mode ends.</li>
+<li><strong>scripting, host access to all sites:</strong> to show the cat on the pages you visit, to mute or pause media when you ask, to lower or pause music when you accept the cat's suggestion (for example after an hour of listening) or turn on its music companion, to dim the page or add warm light when you use Brightness (in every open window), to show pages dark or light when you use Dark / light mode, to cover the page when you press Guard my screen, to take a picture of the visible tab when you press Screenshot or Magnifier in the cat's menu, and to keep text you copy for the Clipboard (only at the moment you copy). Catmin does not collect what you type; for activity counts it only adds up how many clicks, key presses and scrolls there were. Page text is read only when you open a reading tool, and only on your device (see Reading tools).</li>
+<li><strong>storage:</strong> to save the data listed above on your device.</li>
+<li><strong>contextMenus:</strong> to add right-click items such as saving selected text as a note or setting a reminder. They act only when you click them.</li>
+<li><strong>alarms, notifications, idle:</strong> to run your reminders and timers, to pause screen-time counting when you are away, and to count the time you are at the computer (see Time at the computer). The idle signal only says whether the computer was used recently or is locked; it does not say what you were doing.</li>
+<li><strong>activeTab:</strong> only when you start Screenshot or Magnifier with your own keyboard shortcut, to take a picture of that tab.</li>
 </ul>
-<p>This data never leaves your computer. If you remove Catmin, the browser deletes this data.</p>
-<h2>Permissions and why Catmin needs them</h2>
-<ul>
-<li><strong>Access to the pages you visit:</strong> to show your cat and its tools (screenshot, magnifier, pen, reading mode, translation) on the page you are reading. Catmin does not read, collect or store the content of these pages.</li>
-<li><strong>Active tab and screenshots:</strong> to take a screenshot only when you ask for one. The image is saved to your computer, not uploaded.</li>
-<li><strong>Storage, alarms and notifications:</strong> to save your settings and show reminders on time.</li>
-<li><strong>Audio (offscreen):</strong> to play the cat's sounds.</li>
-<li><strong>Blocking rules:</strong> to hide ads and site notifications while Focus mode is on.</li>
-<li><strong>History (optional):</strong> asked only if you use "Find a tab", and used only on your computer to search your history.</li>
-</ul>
+<h2>Screenshots and magnifier</h2>
+<p>A screenshot is taken only when you press Screenshot. You can take the visible area or drag a rectangle to keep only that part. It stays on your device and is saved only when you press Download. The magnifier shows a picture of the tab enlarged in a lens on the same page; the picture is kept in memory only while the magnifier is open and is never saved or sent anywhere. The cat and its speech bubbles are hidden from both. Pen drawings stay on the page and are never saved or sent.</p>
+<h2>Optional health tracking</h2>
+<p>Health tracking is optional and off by default. If you turn it on, Catmin keeps on your device: your daily water goal and bottle size, meal times and what you plan to eat, what you mark as eaten with a rough calorie estimate, an optional daily calorie goal, your height and the weights you enter (for BMI), and, if you use the discreet personal reminder, your cycle start dates. You can also log a meal from the daily report. Calories and BMI are worked out on your device from a built-in table; they are rough estimates, not medical advice. Nothing is sent anywhere. You can delete weight and cycle data with Delete data in Settings.</p>
+<h2>Site safety check</h2>
+<p>When you ask the cat whether a site looks safe, it checks signals on that page locally (such as https, unusual domain endings and look-alike brand names). Nothing is sent anywhere.</p>
+<h2>Reading tools</h2>
+<p>Reading mode, read aloud and translation work only when you open them, and only on the page in front of you. Read aloud first uses the voices installed on your computer. If there is none for the page's language, it uses your browser's own online voice (Google in Chrome, Microsoft in Edge): the text being read is sent to that company's speech service, under its privacy terms, only while it reads. The read-aloud panel tells you when this happens, and you can stop it at any time.</p>
+<p>Translation uses the browser's built-in translator on your device, into the language you choose. The first time you use a language, the browser itself downloads a language pack. If a language pair isn't available directly, Catmin translates through English, still on your device. Catmin does not store or send the text.</p>
+<h2>Screen recorder</h2>
+<p>Recording starts only when you press Start recording in Catmin's recorder window, and you choose in the browser's own window what to share (a screen, a window or a tab). If you turn them on, the sound of that screen or tab and your microphone are recorded too; the browser asks for microphone permission first. The recording is kept in memory while you record; when you stop, the recorder window shows a preview, and the file is saved to your downloads only if you press Download. If you close the window without downloading, the recording is discarded. It is never uploaded or sent anywhere. While recording, the toolbar button shows “REC” and, if you choose, the cat hides so it isn't in the video.</p>
+<h2>Deleting your data</h2>
+<p>You can reset everything from Catmin's Settings page. Removing the extension also removes all its stored data from your browser. A backup file you saved stays in your downloads until you delete it.</p>
+<h2>When you remove Catmin</h2>
+<p>When you remove Catmin, everything it kept on your device is deleted with it. From version 2.29 a short goodbye page opens in a new tab (on claude.ai or on this website). The page asks you nothing. As with any web page, its host receives an ordinary page request from your browser, and if the page opens on this website, the visit is counted as described under <a href="#this-website">This website</a>. Catmin adds no information to that address.</p>
 <h2>Children</h2>
-<p>Catmin does not collect personal information from anyone, including children.</p>
-<h2>Changes</h2>
-<p>If this policy changes, the new version will be posted on this page with a new date.</p>
-<h2>Contact</h2>
-<p>Questions about privacy: <a href="mailto:aleynakeles40@gmail.com">aleynakeles40@gmail.com</a></p>
+<p>Catmin is a general-audience tool and is not directed at children under 13.</p>
+<h2>Limited Use</h2>
+<p>Catmin's use of information complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. Data is used only to provide the features described above.</p>
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be published on this page with a new date. Questions: <a href="mailto:aleynakeles40@gmail.com">aleynakeles40@gmail.com</a> (developer: Aleyna Keleş).</p>
 <h2 id="this-website">This website</h2>
 <p>This website (aleyna-keles.github.io/catmin) uses Google Analytics 4 to count visits, which pages are read and how often the store buttons and videos are used. This helps decide what to improve. It does not identify you, and it is not connected to the Catmin extension or to anything you do in it.</p>
 <ul>
@@ -85,7 +128,94 @@ gtag('js',new Date());gtag('config','G-1GMG619F7F',{allow_google_signals:false,a
 <li>Google processes this data under its own <a href="https://policies.google.com/privacy" rel="noopener">privacy policy</a>. Data is kept for 14 months.</li>
 </ul>
 <p>Videos on the home page load from YouTube (in privacy-enhanced mode) only when you press play.</p>
+</div>
+<div id="tr" class="policy" lang="tr">
+<p><em>Son güncelleme: 25 Aralık 2026 · Catmin 2.7.0 ve sonrası için geçerlidir</em></p>
+<h2>Catmin nedir</h2>
+<p>Catmin, Chrome ve Microsoft Edge için ücretsiz bir tarayıcı eklentisidir. Ziyaret ettiğin sitelerin köşesinde yaşayan çizgi bir kedi küçük işlerde yardım eder: su, duruş ve göz molası hatırlatıcıları, alarm ve geri sayım, notlar ve yapılacaklar, ders, iş, freelance, hobi ve eğlence modları, bilgisayar başında seçtiğin süre dolunca hazır olan günlük rapor, günlük ekran ve bilgisayar süresi sayılarını grafiklerle gösteren Rapor merkezi, odak modu, son kopyaladığın 10 şeyi (yazı ve istersen görsel) tutan pano, ekran kaydı, isteğe bağlı sağlık takibi (su, öğün, kilo), sekme düzenleme ve bulma, yakın zamandaki tarama geçmişini silme, bölünmüş ekran, okuma araçları, ekran görüntüsü, büyüteç, parlaklık ve sarı ışık, siteler için karanlık / aydınlık mod, seni adınla selamlayan ve müzik dinlerken eşlik eden kedi ve basit mini oyunlar. Reklam, hesap ya da ücretli özellik yoktur.</p>
+<h2>Kısaca</h2>
+<p>Catmin'in bildiği her şey kendi bilgisayarında, tarayıcının yerel eklenti deposunda kalır. Catmin'in sunucusu yoktur. Verilerini kimseye göndermez, satmaz, kiralamaz ya da paylaşmaz; eklenti analiz, takip veya reklam kodu kullanmaz. Senin açtığın tek bir istisna var: sesli okuma, bilgisayarında o dilde ses yoksa tarayıcının çevrimiçi sesini kullanabilir (bkz. Okuma araçları).</p>
+<p>Yalnızca bu web sitesi (eklenti değil) ziyaretleri Google Analytics ile sayar. Bkz. <a href="#bu-web-sitesi">Bu web sitesi</a>.</p>
+<h2>Cihazında saklanan veriler</h2>
+<ul>
+<li><strong>Kedin ve ayarların:</strong> kedi adı, tüy rengi, aksesuarlar, oda eşyaları, balıklar (oyun içi para), oyun skorları, dil, hatırlatıcı ve sessiz saat ayarları.</li>
+<li><strong>Adın (isteğe bağlı):</strong> Catmin'e adını söylersen, kedinin sana adınla seslenebilmesi için cihazında saklanır. Ayarlar › Profil'den değiştirebilir ya da silebilirsin.</li>
+<li><strong>Hatırlatıcılar, notlar ve yapılacaklar:</strong> oluşturduğun alarm, geri sayım, not ve yapılacaklar.</li>
+<li><strong>Modlar ve planlar:</strong> seçtiğin modlar (Öğrenci, İş, Freelance, Hobi, Eğlence) ve girersen ders programın, ödev teslim tarihlerin, ders çalışma planın ve öğle arası saatin. Yalnızca hatırlatmalarını doğru zamanda yapmak için kullanılır. 2.26 sürümünden itibaren Catmin çalışma saatlerini sormaz ve tutmaz; daha önce kaydedilmiş olanlar eklenti güncellenince silinir.</li>
+<li><strong>Sayfadan notlar:</strong> seçtiğin yazıyı not olarak kaydedersen, sayfayı yeniden açabilmen için sayfanın adresi ve başlığı da notla birlikte saklanır. Kaydetmeden önce bu kutunun işaretini kaldırabilirsin.</li>
+<li><strong>Yuvanın yerleri:</strong> kedinin bir düğmeye yol verdiği sitelerde o yer cihazında hatırlanır (site adı ve bir konum); yuva bir dahaki sefere başka yerden başlar. Ayarlar → Siteler → Unut ile silinir.</li>
+<li><strong>Ekran süresi özeti:</strong> bir sekmeyi aktif kullanırken Catmin günün ve haftanın karnesi için o sitenin alan adına (ör. example.com) bir dakika ekler. Tam sayfa adresleri, sayfa içerikleri ve tarama geçmişi saklanmaz.</li>
+<li><strong>Günlük sağlık sayaçları:</strong> içilen su bardağı, göz molası, duruş kontrolü ve biten görevler; kedinin selamını açar (2.29 sürümünden itibaren kapalı başlar) ve günde bir kez sorduğu “Bugün nasılsın?” sorusunu cevaplarsan seçtiğin cevap (İyiyim, Eh işte, Yorgunum ya da Stresliyim). Yalnızca kendi günün raporunda gösterilir.</li>
+<li><strong>Bilgisayar başında geçen süre (2.26 sürümünden itibaren):</strong> tarayıcı açıkken Catmin, tarayıcının kendi “boşta” sinyalini (son birkaç dakikada klavye ya da fare kullanıldı mı, ekran kilitli mi) kullanarak bilgisayar başında olduğun dakikaları sayar: gün ve saat başına dakika, günün ilk ve son etkin anı ve yaklaşık 10 dakikadan uzun kaç ara verdiğin. Catmin tarayıcının dışında hangi programı ya da pencereyi kullandığını göremez ve bunlarla ilgili hiçbir şey tutmaz; yalnızca süre tutulur. Tarayıcı kapalıyken hiçbir şey sayılmaz. Bu sayılar, seçtiğin süre (4, 6, 8 ya da 10 saat) dolunca günlük raporunun hazır olduğunu söylemek, kedinin hatırlatmalarını aralıklı yapmak ve döndüğünde bir süre sessiz kalmasını sağlamak ve Rapor merkezindeki grafikler için kullanılır. Günlük özetle birlikte 60 gün cihazında kalır; hiçbir yere gönderilmez.</li>
+<li><strong>Günlük sağlık sayıları:</strong> saat saat ekran süresi, saat saat odak modunda geçen dakikalar, molasız en uzun süre, gece dakikaları ve sosyal medya ile video sitelerinde geçen dakikalar (alan adlarından, cihazında, kendi sosyal medya listene göre hesaplanır). Yalnızca sayılar tutulur; neye tıkladığın, hangi sekmeler olduğu ya da ne yazdığın tutulmaz.</li>
+<li><strong>Etkinlik sayaçları (2.19 sürümünden itibaren):</strong> yalnız sayı olarak tutulur: tıklama, tuşa basma, kaydırma, açılan ve kapatılan sekme, gezilen farklı site sayısı ve kullanılan Catmin araçları. Hangi tuş, ne yazdığın, nereye tıkladığın, hangi sekme ya da sayfa olduğu asla tutulmaz. Ayarlar › Siteler ve ekran süresi › Etkinlik sayaçları'ndan kapatabilirsin.</li>
+<li><strong>Kedi bakımı ve sosyal medya dakikaları (2.27 sürümünden itibaren):</strong> günlük özet, Rapor merkezinde gösterilebilmesi için, kedini kaç kez beslediğini, ona kaç kez su verdiğini, kaç kez sevdiğini ve oynadığını ve o gün en çok kullandığın üç sosyal medya sitesinde geçen dakikaları (yalnızca alan adı) da yalnız sayı olarak tutar. 2.28 sürümünden itibaren kedinin o gün kaç şey istediğini (mama, su, oyun, uyku, ayıcık, sevgi), bunlardan kaçını karşıladığını ya da kaçırdığını yalnız sayı olarak, gün sonunda kedinin hâlini de üç etiketten biri (mutlu, idare eder, üzgün) olarak tutar. İsteğe bağlı sosyal medya süresi uyarısı ve kalk-yürü molası (ikisi de kapalı başlar) yalnız bu sayıları ve bilgisayar başında geçen süreyi kullanır; yeni bir şey saklamaz.</li>
+<li><strong>Günlük özet:</strong> 60 gün cihazında kalır; Rapor merkezinde (gün gün, bu hafta, 30 gün) ve araç çubuğundaki Catmin düğmesinde günün raporunda gösterilir (en çok dakika geçirdiğin siteler, yalnızca alan adı).</li>
+<li><strong>Birlikte yapılan molalar (2.29 sürümünden itibaren):</strong> bir mola hatırlatmasına “Birlikte yapalım” dersen ya da göz, esneme, duruş ya da uzun molayı kendin başlatırsan Catmin cihazında kısa bir kayıt tutar: başladığı saat, molanın türü, kaç saniye sürdüğü ve tamamlandığı mı yarıda mı bırakıldığı (günde en çok 30 kayıt). Yalnızca kendi raporunda gösterilir. “Dikkat ederim” ya da “Sonra” dersen ya da hiç yanıt vermezsen hiçbir şey kaydedilmez.</li>
+<li><strong>İlerleme:</strong> seviyen, sağlıklı gün serin, haftalık patilerin, kazanımların ve yaptığın göz molası sayısı gibi toplamlar. Cihazında kalır; yalnızca Catmin içindeki ödüller için kullanılır.</li>
+<li><strong>Seçimlerin:</strong> Catmin'i en çok ne için kullanacağın (isteğe bağlı, ilk açılışta), Eğlence modunda hangi davranışların açık olduğu, bakım hatırlatma aralıkları, günlük raporun bilgisayar başında kaç saat sonra hazır olacağı, parlaklık ve sarı ışığın gücü, karanlık / aydınlık mod, müzik şeridinin boyu, karşılama ve konuşma balonu seslerinin çalıp çalmayacağı. Karşılama sesi eklentinin içindeki bir ses dosyasıdır; çalarken hiçbir yere bağlanılmaz.</li>
+<li><strong>Vurgular:</strong> Vurgula aracını kullanırsan vurguladığın sözcükler, çevresindeki birkaç harf, renk ve sayfanın adresi cihazında tutulur (en çok 300 sayfa); sayfayı yeniden açınca vurgular geri gelir. Hiçbir yere gönderilmez.</li>
+<li><strong>Pano, yazılar:</strong> bir sitede yazı kopyaladığında ya da kestiğinde Catmin kopyaladığın son 10 şeyi (yazılar her biri en çok 5.000 karakter) zamanı ve sitenin alan adıyla tutar; Pano panelinden yeniden kopyalayabilir ya da bir yazı kutusuna ekleyebilirsin. Yazı için Catmin panonu okumaz; yalnızca kopyalama anında seçili olan yazıyı ya da sitenin panoya koyduğu düz yazıyı alır. Sayfanın içine gömülü çerçevelerde kopyaladığın yazı da alınır; adres çubuğunda ya da başka programlarda kopyaladığın yazı alınmaz.</li>
+<li><strong>Pano, görseller (2.22 sürümünden itibaren; Pano panelinde “Görselleri de kaydet”i açana kadar kapalı):</strong> kopyaladığın seçimin içinde görsel varsa Catmin bunlardan en çok 3'ünü sayfanın kendi görsel adreslerinden indirir; ayrıca yalnızca isteğe bağlı pano okuma iznini de verirsen, bir görseli kopyaladıktan hemen sonra (ör. sağ tık › Görüntüyü kopyala ya da sitenin kopyala düğmesi) ve Pano panelini açtığında panodaki yalnızca görseli okur, yazıyı asla. Bu yüzden başka bir programda kopyaladığın bir görsel, paneli açtığında alınabilir. Görseller küçültülür (en çok 1280 piksel) ve küçük önizlemesi, boyutu, sitenin alan adı ve aynısını iki kez tutmamak için bir parmak iziyle cihazında saklanır.</li>
+<li><strong>Pano, kontrol sende:</strong> şifre kutularından ve gizli pencerelerden hiçbir şey alınmaz. Öğeleri tek tek ya da hepsini silebilir, görselleri ya da Pano'yu panelinden kapatabilirsin. Hiçbir yere gönderilmez.</li>
+<li><strong>Yedek dosyası:</strong> yalnızca Ayarlar'da Yedekle'ye bastığında Catmin notlarını, yapılacaklarını, kedini ve ayarlarını bir dosya olarak kendi bilgisayarının indirilenler klasörüne kaydeder. Hiçbir yere yüklenmez. Geri yükle yalnızca senin seçtiğin dosyayı cihazında okur.</li>
+<li><strong>Tanı bilgisi:</strong> Catmin'in son 40 hatası (zaman, Catmin'in hangi bölümü, adres ve e-postaları silinmiş hata mesajı, dosya ve satır). Site adresi, sayfa içeriği ya da yazdığın metin yoktur. Hiçbir yere gönderilmez; Ayarlar'da görebilir ya da silebilirsin.</li>
+<li><strong>Tarayıcı açıkken:</strong> korunan sekmeler ve bölünmüş ekran için yalnızca sekme ve pencere kimlikleri oturum deposunda tutulur (adres ya da içerik yok); tarayıcı kapanınca silinir.</li>
+</ul>
+<h2>Tarayıcı izinleri ne için kullanılır</h2>
+<ul>
+<li><strong>tabs, tabGroups, sessions:</strong> istediğinde uzun süredir kullanmadığın sekmeleri (önce listesini görürsün) kapatmak, sekmeleri gruplamak ve kapanan sekmeleri geri açmak; Sekme bul'da son kapatılan sekmeleri (başlık ve site adı) saklamadan listelemek; ekran süresi özeti için hangi sitenin aktif olduğunu görmek; etkinlik sayaçları için açılan ve kapatılan sekmeleri saymak (yalnız sayı, adres yok).</li>
+<li><strong>history (isteğe bağlı, kurulumda istenmez):</strong> yalnızca izin verirsen ve yalnızca senin başlattığın iki iş için. (1) Sekme bul'da “Geçmişte de ara”: arama, yazdığın kelimelerle cihazında yapılır; sonuçlar listede gösterilir, saklanmaz ya da gönderilmez. (2) Geçmişi sil (son 1 saat ya da son 24 saat): Catmin o zaman aralığındaki tarama geçmişini cihazında siler. Kaç kayıt silindiğini söyleyebilmek için yalnızca sayar; kayıtları saklamaz, göndermez. Şifrelere, çerezlere ve açık sekmelere dokunulmaz. Bu izni istediğin zaman chrome://extensions → Ayrıntılar'dan kaldırabilirsin.</li>
+<li><strong>clipboardRead (isteğe bağlı, kurulumda istenmez):</strong> yalnızca Pano panelinde “Görselleri de kaydet”i açıp izin verirsen. Catmin o zaman kopyaladıktan hemen sonra ve Pano panelini açtığında, görünmeyen bir eklenti sayfasında panodaki yalnızca görseli okur (yazıyı asla) ve Pano başlığında anlatıldığı gibi cihazında saklar. Bu izni istediğin zaman chrome://extensions → Ayrıntılar'dan kaldırabilirsin.</li>
+<li><strong>offscreen:</strong> henüz tıklamadığın bir sayfada tarayıcı sesi engellediğinde kedinin kısa hatırlatma sesini görünmeyen bir eklenti sayfasından çalmak; yalnızca Pano görselleri için pano okuma iznini verdiysen panodaki görseli orada okumak. Hiçbir şey göndermez.</li>
+<li><strong>declarativeNetRequestWithHostAccess (Odak modu):</strong> odak modunu açtığında Catmin, eklentinin içindeki hazır bir listeyle (EasyList'ten türetildi) reklamları ve sitelerin bildirim pencerelerini durdurur. Cihazında çalışır; hiçbir şey okunmaz, saklanmaz ya da gönderilmez. Odak bitince kapanır.</li>
+<li><strong>scripting, tüm sitelere erişim:</strong> kediyi ziyaret ettiğin sayfalarda göstermek, istediğinde medyayı sessize almak ya da durdurmak, kedinin önerisini kabul ettiğinde ya da müzik arkadaşını açtığında müziğin sesini kısmak veya durdurmak (ör. bir saat dinledikten sonra), Parlaklık ile sayfayı karartmak ya da sarı ışık eklemek (açık olan bütün pencerelerde), Karanlık / aydınlık mod ile sayfaları koyu ya da açık göstermek, Ekranı koru ile sayfayı örtmek ve kedinin menüsünde Ekran görüntüsü'ne ya da Büyüteç'e bastığında görünen sekmenin görüntüsünü almak; Pano için kopyaladığın yazıyı da (yalnızca kopyalama anında) tutmak. Catmin yazdıklarını toplamaz; etkinlik sayaçları için yalnız kaç tıklama, tuşa basma ve kaydırma olduğunu toplar. Sayfa metni yalnızca bir okuma aracını açtığında ve yalnızca cihazında okunur (bkz. Okuma araçları).</li>
+<li><strong>storage:</strong> yukarıdaki verileri cihazına kaydetmek.</li>
+<li><strong>contextMenus:</strong> sağ tık menüsüne seçili yazıyı not olarak kaydetme ya da hatırlatıcı kurma gibi seçenekler eklemek. Yalnızca sen tıklayınca çalışır.</li>
+<li><strong>alarms, notifications, idle:</strong> hatırlatıcı ve zamanlayıcıları çalıştırmak, bilgisayar başında değilken ekran süresi sayımını durdurmak ve bilgisayar başında geçen süreyi saymak (bkz. Bilgisayar başında geçen süre). Boşta sinyali yalnızca bilgisayarın yakın zamanda kullanılıp kullanılmadığını ya da kilitli olup olmadığını söyler; ne yaptığını söylemez.</li>
+<li><strong>activeTab:</strong> yalnızca Ekran görüntüsü'nü ya da Büyüteç'i kendi klavye kısayolunla başlattığında o sekmenin görüntüsünü almak için.</li>
+</ul>
+<h2>Ekran görüntüsü ve büyüteç</h2>
+<p>Ekran görüntüsü yalnızca Ekran görüntüsü'ne bastığında alınır. Görünen alanı alabilir ya da sürükleyerek yalnızca bir parçayı seçebilirsin. Cihazında kalır, yalnızca İndir'e basınca kaydedilir. Büyüteç, sekmenin görüntüsünü aynı sayfada bir mercekte büyüterek gösterir; görüntü yalnızca büyüteç açıkken bellekte tutulur, hiçbir yere kaydedilmez ya da gönderilmez. Kedi ve konuşma balonları ikisinde de görünmez. Kalemle yaptığın çizimler yalnızca sayfanın üstünde durur; kaydedilmez, gönderilmez.</p>
+<h2>İsteğe bağlı sağlık takibi</h2>
+<p>Sağlık takibi isteğe bağlıdır ve kapalı başlar. Açarsan Catmin şunları cihazında tutar: günlük su hedefin ve kabının boyu, öğün saatlerin ve ne yiyeceğin, yedim diye işaretlediklerin ve yaklaşık kalorileri, isteğe bağlı günlük kalori hedefin, VKİ için boyun ve yazdığın kilolar, gizli ifadeli kişisel hatırlatmayı kullanırsan döngü başlangıç tarihlerin. Öğününü günün raporundan da ekleyebilirsin. Kalori ve VKİ, eklentinin içindeki bir tabloyla cihazında hesaplanır; yaklaşık değerlerdir, tıbbi öneri değildir. Hiçbir şey dışarı gönderilmez. Kilo ve döngü verilerini Ayarlar'daki Verileri sil ile silebilirsin.</p>
+<h2>Site güvenlik kontrolü</h2>
+<p>Kediye bir sitenin güvenli görünüp görünmediğini sorduğunda, sayfadaki işaretleri (https, alışılmadık alan adı uzantıları, marka taklidi adlar gibi) cihazında kontrol eder. Hiçbir şey dışarı gönderilmez.</p>
+<h2>Okuma araçları</h2>
+<p>Okuma kipi, sesli okuma ve çeviri yalnızca sen açınca ve yalnızca önündeki sayfada çalışır. Sesli okuma önce bilgisayarında yüklü sesleri kullanır. Sayfanın dilinde yüklü ses yoksa tarayıcının kendi çevrimiçi sesini kullanır (Chrome'da Google, Edge'de Microsoft): okunan yazı, yalnızca okurken, o şirketin gizlilik koşullarıyla konuşma hizmetine gönderilir. Bu durumda sesli okuma paneli bunu sana söyler; istediğin an durdurabilirsin.</p>
+<p>Çeviri, tarayıcının cihazdaki yerleşik çevirmeniyle, seçtiğin dile yapılır. Bir dili ilk kullandığında dil paketini tarayıcı kendisi indirir. Bir dil çifti doğrudan yoksa Catmin yine cihazında, İngilizce üzerinden çevirir. Catmin metni saklamaz, bir yere göndermez.</p>
+<h2>Ekran kaydı</h2>
+<p>Kayıt yalnızca Catmin'in kayıt penceresinde Kaydı başlat'a bastığında başlar; neyin paylaşılacağını (bir ekran, bir pencere ya da bir sekme) tarayıcının kendi penceresinde sen seçersin. Açarsan o ekranın ya da sekmenin sesi ve mikrofonun da kaydedilir; tarayıcı önce mikrofon izni ister. Kayıt sürerken bellekte tutulur; durdurduğunda kayıt penceresinde önizleme çıkar ve dosya yalnızca İndir'e basarsan indirilenler klasörüne kaydedilir. İndirmeden pencereyi kapatırsan kayıt silinir. Hiçbir yere yüklenmez ya da gönderilmez. Kayıt sürerken araç çubuğundaki düğmede “REC” yazar; istersen kedi videoda görünmesin diye saklanır.</p>
+<h2>Verilerini silme</h2>
+<p>Her şeyi Catmin Ayarlar sayfasından sıfırlayabilirsin. Eklentiyi kaldırmak da tüm verilerini tarayıcından siler. Kaydettiğin bir yedek dosyası, sen silene kadar indirilenler klasöründe kalır.</p>
+<h2>Catmin'i kaldırdığında</h2>
+<p>Catmin'i kaldırdığında cihazında tuttuğu her şey onunla birlikte silinir. 2.29 sürümünden itibaren yeni sekmede kısa bir veda sayfası açılır (claude.ai'de ya da bu web sitesinde). Sayfa sana hiçbir şey sormaz. Her web sayfasında olduğu gibi, sayfanın durduğu site tarayıcından sıradan bir sayfa isteği alır; sayfa bu web sitesinde açılırsa ziyaret <a href="#bu-web-sitesi">Bu web sitesi</a> bölümünde anlatıldığı gibi sayılır. Catmin bu adrese hiçbir bilgi eklemez.</p>
+<h2>Çocuklar</h2>
+<p>Catmin genel kitleye yönelik bir araçtır; 13 yaş altı çocuklara yönelik değildir.</p>
+<h2>Sınırlı Kullanım</h2>
+<p>Catmin'in bilgi kullanımı, Sınırlı Kullanım şartları dahil Chrome Web Store Kullanıcı Verileri Politikası'na uygundur. Veriler yalnızca yukarıda anlatılan özellikler için kullanılır.</p>
+<h2>Değişiklikler ve iletişim</h2>
+<p>Bu politika değişirse yeni sürümü yeni tarihle bu sayfada yayınlanır. Sorular için: <a href="mailto:aleynakeles40@gmail.com">aleynakeles40@gmail.com</a> (geliştirici: Aleyna Keleş).</p>
+<h2 id="bu-web-sitesi">Bu web sitesi</h2>
+<p>Bu web sitesi (aleyna-keles.github.io/catmin) ziyaretleri, hangi sayfaların okunduğunu ve mağaza düğmeleri ile videoların ne kadar kullanıldığını saymak için Google Analytics 4 kullanır. Bu, neyi iyileştireceğimize karar vermemize yardım eder. Seni tanımlamaz; Catmin eklentisiyle ya da eklentide yaptıklarınla bağlantılı değildir.</p>
+<ul>
+<li>Reklam ve reklam çerezi yoktur. Google sinyalleri ve reklam kişiselleştirme kapalıdır.</li>
+<li>Türkiye dahil Avrupa'da analiz çerezleri yalnızca <strong>Allow</strong> (İzin ver) seçersen konur. Diğer yerlerde istediğin zaman kapatabilirsin.</li>
+<li>Seçimini istediğin zaman değiştirebilirsin: <a href="#" data-consent-open>Çerez ayarları</a>.</li>
+<li>Google bu verileri kendi <a href="https://policies.google.com/privacy" rel="noopener">gizlilik politikasına</a> göre işler. Veriler 14 ay saklanır.</li>
+</ul>
+<p>Ana sayfadaki videolar YouTube'dan (gizliliği artırılmış modda) yalnızca oynat düğmesine bastığında yüklenir.</p>
+</div>
 </div></div>
+<script>
+(function(){var en=document.getElementById('en'),tr=document.getElementById('tr'),links=document.querySelectorAll('[data-lang]');
+function show(first){var h=decodeURIComponent(location.hash.slice(1)),t=h&&document.getElementById(h);
+if(!first&&!(t&&(en.contains(t)||tr.contains(t))))return;
+var isTr=!!(t&&tr.contains(t));en.hidden=isTr;tr.hidden=!isTr;
+links.forEach(function(a){var on=(a.dataset.lang==='tr')===isTr;if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');});
+if(t&&h!=='en'&&h!=='tr')t.scrollIntoView();else if(t)requestAnimationFrame(function(){window.scrollTo(0,0)});}
+addEventListener('hashchange',function(){show(false)});show(true);})();
+</script>
 </main>
 <footer class="site-foot"><div class="wrap">
 <div class="foot-grid">
